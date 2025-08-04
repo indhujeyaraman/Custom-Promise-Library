@@ -1,0 +1,53 @@
+{
+  "name": "custom-promise-library",
+  "version": "1.0.0",
+  "description": "Educational JavaScript Promise implementation from scratch with comprehensive features and detailed documentation",
+  "main": "custom-promise.js",
+  "module": "custom-promise.es6.js",
+  "scripts": {
+    "test": "node test-examples.js",
+    "start": "node test-examples.js",
+    "build": "mkdir -p dist && uglifyjs custom-promise.js -o dist/custom-promise.min.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "promise",
+    "javascript",
+    "educational",
+    "async",
+    "es6",
+    "microtask",
+    "promise-a-plus",
+    "thenable",
+    "chaining",
+    "error-handling"
+  ],
+  "author": "Custom Promise Library Contributors",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/custom-promise-library.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/custom-promise-library/issues"
+  },
+  "homepage": "https://github.com/yourusername/custom-promise-library#readme",
+  "files": [
+    "custom-promise.js",
+    "custom-promise.es6.js",
+    "dist/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=6.0.0"
+  },
+  "devDependencies": {
+    "uglify-js": "^3.17.4"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead"
+  ]
+} 
